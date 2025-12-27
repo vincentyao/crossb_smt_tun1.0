@@ -1,0 +1,23 @@
+[2025-12-27 11:59:58] [INFO] [AgentNodes] - Gatekeeper 处理: 我的ctr只有0.3，需要关闭广告吗
+[2025-12-27 12:00:01] [INFO] [AgentNodes] - 执行检索: 点击率 CTR 广告优化 关闭广告 广告表现
+[2025-12-27 12:00:01] [INFO] [VectorStore] - 初始化 Embedding 模型 (all-MiniLM-L6-v2)...
+[2025-12-27 12:00:09] [INFO] [AgentNodes] - 执行检索: 负向优化 压降CTR 广告止损 素材衰退
+[2025-12-27 12:00:11] [INFO] [AgentNodes] - 执行检索: CTR压停  素材衰退止损  负向止损  衰退压降
+[2025-12-27 12:01:04] [INFO] [VectorStore] - 🗑️ 知识库已彻底重置
+[2025-12-27 12:09:44] [INFO] [VectorStore] - 开始入库处理: 1 个文档片段
+[2025-12-27 12:11:55] [INFO] [VectorStore] - 🗑️ 知识库已彻底重置
+[2025-12-27 12:24:17] [INFO] [VectorStore] - 开始入库处理: 1 个文档片段
+[2025-12-27 12:24:17] [INFO] [VectorStore] - 初始化 Embedding 模型 (all-MiniLM-L6-v2)...
+[2025-12-27 12:24:26] [INFO] [VectorStore] - ✅ 素材入库成功
+[2025-12-27 12:24:26] [INFO] [FileRegistry] - 文件已注册: bernice.m4a (Hash: a2f9a57f...)
+[2025-12-27 12:26:08] [INFO] [AgentNodes] - Gatekeeper 处理: 我的ctr3.0，优秀吗
+[2025-12-27 12:26:10] [INFO] [AgentNodes] - 执行检索: 点击率 广告表现 优秀标准 跨境电商 广告优化
+[2025-12-27 12:27:11] [INFO] [AgentNodes] - Gatekeeper 处理: 我的ctr3.0，优秀吗
+
+
+[2025-12-27 12:27:13] [INFO] [AgentNodes] - 执行检索: 点击率 CTR 优秀 标准 跨境电商
+[2025-12-27 12:47:29] [INFO] [AgentNodes] - Gatekeeper 处理: hhh
+[2025-12-27 12:47:31] [INFO] [AgentNodes] - 执行检索: hhh
+[2025-12-27 12:47:31] [INFO] [VectorStore] - 初始化 Embedding 模型 (all-MiniLM-L6-v2)...
+[2025-12-27 12:47:41] [INFO] [AgentNodes] - 执行检索: 三高词
+[2025-12-27 12:47:47] [INFO] [AgentNodes] - 执行检索: 高客单 高转化 高潜力词
